@@ -11038,7 +11038,7 @@ __metadata:
     react-dom: "npm:18.2.0"
     react-router-dom: "npm:6.30.3"
     rsbuild-config-cozy-app: "npm:0.10.0"
-    twake-i18n: "npm:^0.3.1"
+    twake-i18n: "npm:^0.4.1"
     typescript: "npm:5.9.3"
   languageName: unknown
   linkType: soft
@@ -13819,9 +13819,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"twake-i18n@npm:^0.3.1":
-  version: 0.3.4
-  resolution: "twake-i18n@npm:0.3.4"
+"twake-i18n@npm:^0.4.1":
+  version: 0.4.1
+  resolution: "twake-i18n@npm:0.4.1"
   dependencies:
     date-fns: "npm:2.30.0"
     lodash: "npm:^4.17.21"
@@ -13829,7 +13829,7 @@ __metadata:
   peerDependencies:
     react: ^16 || ^17 || ^18
     react-dom: ^16 || ^17 || ^18
-  checksum: 10c0/71ff01c4755ae2660726247dacde60abe989f778acf1260bc224962440b590ba935c8a1dcb2b0ea14df8f005b4d1ceccff2f1b3845124808d6614e8a896ff8c9
+  checksum: 10c0/b39ae3c62b1672f2a74c9bff52f36a0bf37f3337bb3debc74d19e7affb9c31bc3d8d04ad88acb718606b04d8b7648efe8ac65fe417c485c74235d0376469366d
   languageName: node
   linkType: hard
 
