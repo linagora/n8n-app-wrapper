@@ -50,11 +50,6 @@
       "type": "io.cozy.settings",
       "verbs": ["GET"]
     },
-    "contacts": {
-      "description": "Required by the cozy-bar to display the avatar",
-      "type": "io.cozy.contacts",
-      "verbs": ["GET"]
-    },
     "files": {
       "description": "Required by the cozy-bar to get shortcuts, and by the Twake Drive n8n nodes to create, change and share files",
       "type": "io.cozy.files",
