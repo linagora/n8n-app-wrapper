@@ -7038,10 +7038,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-device-helper@npm:^4.0.2":
-  version: 4.0.3
-  resolution: "cozy-device-helper@npm:4.0.3"
-  checksum: 10c0/6f3a7387f4f7642cb5c4382ead316b2041fd2ed6d5463373c340f8f0cfb4a0b1e8421dff4a02347181b327f999879de86d02f5cea6399f439a90397d6b89dfb8
+"cozy-device-helper@npm:^4.0.3":
+  version: 4.0.7
+  resolution: "cozy-device-helper@npm:4.0.7"
+  checksum: 10c0/fe21acdec579047570773e88456939926e10543f13a706122b7701ce349c4c67b2b569364125c9b759c2307451a4696493331184d7ba97d0a2dc7a012aab4aa8
   languageName: node
   linkType: hard
 
@@ -11020,7 +11020,7 @@ __metadata:
     cozy-bar: "npm:^38.2.0"
     cozy-client: "npm:^62.3.0"
     cozy-dataproxy-lib: "npm:^4.15.5"
-    cozy-device-helper: "npm:^4.0.2"
+    cozy-device-helper: "npm:^4.0.3"
     cozy-flags: "npm:^4.9.1"
     cozy-intent: "npm:^2.31.1"
     cozy-interapp: "npm:^0.24.2"
