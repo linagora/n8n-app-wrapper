@@ -6938,16 +6938,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-bar@npm:^33.3.3":
-  version: 33.3.5
-  resolution: "cozy-bar@npm:33.3.5"
+"cozy-bar@npm:^38.2.0":
+  version: 38.2.11
+  resolution: "cozy-bar@npm:38.2.11"
   dependencies:
     classnames: "npm:^2.5.1"
-    lodash.set: "npm:^4.3.2"
     prop-types: "npm:15.7.2"
   peerDependencies:
     "@cozy/minilog": ">=1.0.0"
-    cozy-client: ">=60.21.0"
+    "@linagora/twake-icons": ">=2.10.0"
+    cozy-client: ">=60.32.0"
     cozy-dataproxy-lib: ">=4.1.0"
     cozy-device-helper: ">=2.6.0"
     cozy-flags: ">=4.6.1"
@@ -6960,7 +6960,7 @@ __metadata:
     react-dom: ^16 || ^17 || ^18
     react-router-dom: ">=6.14.2"
     twake-i18n: ">=0.3.0"
-  checksum: 10c0/ba7c809349d1135d466dd819c4d738081f343d50a15487e3782d89aa61dad63235078e879034529738f22f695e3a63bd840e17de14560dbe837cb620c0bc79a3
+  checksum: 10c0/e738b129f9e46065b05a418d06864a1452d8c72f75be6b6adbb5e1ab6a0fe24dd7589c4dd40e91f11747f281a8a475efa502212620e44f9c24ef0a8927dd95d8
   languageName: node
   linkType: hard
 
@@ -10497,13 +10497,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash.set@npm:^4.3.2":
-  version: 4.3.2
-  resolution: "lodash.set@npm:4.3.2"
-  checksum: 10c0/c641d31905e51df43170dce8a1d11a1cff11356e2e2e75fe2615995408e9687d58c3e1d64c3c284c2df2bc519f79a98af737d2944d382ff82ffd244ff6075c29
-  languageName: node
-  linkType: hard
-
 "lodash@npm:^4.17.14, lodash@npm:^4.17.21, lodash@npm:^4.18.1":
   version: 4.18.1
   resolution: "lodash@npm:4.18.1"
@@ -11029,7 +11022,7 @@ __metadata:
     comlink: "npm:^4.4.2"
     core-js: "npm:3.51.0"
     cozy-app-publish: "npm:0.45.0"
-    cozy-bar: "npm:^33.3.3"
+    cozy-bar: "npm:^38.2.0"
     cozy-client: "npm:^62.3.0"
     cozy-dataproxy-lib: "npm:^4.13.1"
     cozy-device-helper: "npm:^4.0.2"
