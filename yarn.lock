@@ -7090,16 +7090,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-minilog@npm:^3.10.0":
-  version: 3.10.1
-  resolution: "cozy-minilog@npm:3.10.1"
-  dependencies:
-    microee: "npm:0.0.6"
-  checksum: 10c0/282d3048d44c1b6ffe03c28d34858338e34314bf74ea264cdcabec2f8784bb52c3393ffa0c842c548c74948163f7ced04d2046364f4df19f5edce2f33dcc2882
-  languageName: node
-  linkType: hard
-
-"cozy-minilog@npm:^3.10.5":
+"cozy-minilog@npm:^3.10.1, cozy-minilog@npm:^3.10.5":
   version: 3.10.5
   resolution: "cozy-minilog@npm:3.10.5"
   dependencies:
@@ -11034,7 +11025,7 @@ __metadata:
     cozy-intent: "npm:^2.31.1"
     cozy-interapp: "npm:^0.24.2"
     cozy-logger: "npm:^1.18.1"
-    cozy-minilog: "npm:^3.10.0"
+    cozy-minilog: "npm:^3.10.1"
     cozy-pouch-link: "npm:^62.3.0"
     cozy-realtime: "npm:^5.8.2"
     cozy-search: "npm:^0.26.0"
