@@ -6051,30 +6051,34 @@ __metadata:
   linkType: hard
 
 "assistant-cloud@npm:^0.1.26":
-  version: 0.1.32
-  resolution: "assistant-cloud@npm:0.1.32"
+  version: 0.1.43
+  resolution: "assistant-cloud@npm:0.1.43"
   dependencies:
-    assistant-stream: "npm:^0.3.21"
-  checksum: 10c0/cc794f8ac9df6645fab430ed48f89f52dfffe36b73a93b55909f5b36d21dbcb2f9827795f92608efe606debc41c834470e3c4e398b019f9db660ba7fb497862e
+    assistant-stream: "npm:^0.3.41"
+  checksum: 10c0/ff780cc3845951045b8b4d9c807bf204df575b08eb1aaa383d2287464fb0a6f962b14a459a9de162cbeb533e8679e72ffd2cb3d0b343b3e61569f63ab5af8dee
   languageName: node
   linkType: hard
 
-"assistant-stream@npm:^0.3.11, assistant-stream@npm:^0.3.21":
-  version: 0.3.21
-  resolution: "assistant-stream@npm:0.3.21"
+"assistant-stream@npm:^0.3.11, assistant-stream@npm:^0.3.41":
+  version: 0.3.64
+  resolution: "assistant-stream@npm:0.3.64"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
-    nanoid: "npm:^5.1.11"
-    secure-json-parse: "npm:^4.1.0"
+    "@types/json-schema": "npm:^7.0.15"
+    nanoid: "npm:^6.0.2"
+    secure-json-parse: "npm:^4.1.1"
   peerDependencies:
-    ioredis: ^5.10.1
+    ai: ^6.0.0 || ^7.0.0
+    ioredis: ^5.10.1 || ^6.0.0
     redis: ^5.12.1
   peerDependenciesMeta:
+    ai:
+      optional: true
     ioredis:
       optional: true
     redis:
       optional: true
-  checksum: 10c0/9a2755fc2ae9543fc4dbb9badc98f1d3ea03a3856cf73fac01739379664b71ec2cd3931d868ec587e0d2e241274cb4108ac46e85b1418669361bba49fa19675c
+  checksum: 10c0/c4e9c105c54d6d8852fbf4bd3257e206b7434c1410d0426bf4124d418787972386c14edbcfd8b31e60dd5154e375ec9b3a8f5afd779475619b63a84ae99e6f7a
   languageName: node
   linkType: hard
 
@@ -7124,9 +7128,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-search@npm:^0.26.0":
-  version: 0.26.3
-  resolution: "cozy-search@npm:0.26.3"
+"cozy-search@npm:^3.0.9":
+  version: 3.0.9
+  resolution: "cozy-search@npm:3.0.9"
   dependencies:
     "@assistant-ui/react": "npm:^0.12.5"
     classnames: "npm:^2.5.1"
@@ -7135,21 +7139,23 @@ __metadata:
     react-type-animation: "npm:3.2.0"
     rooks: "npm:7.14.1"
   peerDependencies:
-    cozy-client: ">=60.21.0"
+    "@linagora/twake-icons": ">=2.6.6"
+    cozy-client: ">=60.30.6"
     cozy-device-helper: ">=3.7.1"
     cozy-flags: ">=4.6.1"
     cozy-intent: ">=2.26.0"
+    cozy-interapp: ">=0.17.1"
     cozy-logger: ">=1.10.4"
     cozy-minilog: ">=3.3.1"
     cozy-pouch-link: 54.0.0
     cozy-realtime: ">=5.6.4"
-    cozy-ui: ">=138.1.0"
+    cozy-ui: ">=138.4.0"
     cozy-ui-plus: ">=6.0.0"
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
     react-router-dom: ^6.28.0
     twake-i18n: ">=0.3.0"
-  checksum: 10c0/2cdc71ec6ddef1eceb57d3f55b21173ec034cf7da65c2053bd5c7ddb8acde3d2f0674504d126cbdf3d12d40cd80bd85ee70f9c7a5c8e904efc8b232511c9ebd9
+  checksum: 10c0/03ad50df6a010305b9154a993b599ce535a5852251de89327bae39fa62a1e08d190ab902b55986dc4ee74e0061af29b7875db4f58de2c1fa035c6437eb4dd6ae
   languageName: node
   linkType: hard
 
@@ -11028,7 +11034,7 @@ __metadata:
     cozy-minilog: "npm:^3.10.1"
     cozy-pouch-link: "npm:^62.3.0"
     cozy-realtime: "npm:^5.9.3"
-    cozy-search: "npm:^0.26.0"
+    cozy-search: "npm:^3.0.9"
     cozy-tsconfig: "npm:^1.8.1"
     cozy-ui: "npm:^146.6.0"
     cozy-ui-plus: "npm:^15.0.9"
@@ -11046,12 +11052,21 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"nanoid@npm:^5.1.11, nanoid@npm:^5.1.7":
-  version: 5.1.11
-  resolution: "nanoid@npm:5.1.11"
+"nanoid@npm:^5.1.7":
+  version: 5.1.16
+  resolution: "nanoid@npm:5.1.16"
   bin:
     nanoid: bin/nanoid.js
-  checksum: 10c0/91580d18c29263ac0e871734f0d86e7f906f523f974d3c30fc65354ccf387ccffd606c2a6c28acc2977a3950146347e790ce9e3f514133a48995af5ccdb308ce
+  checksum: 10c0/04b4f96237f5639716da0e98f453361b313bebaf458bb67dea2d384724fc8b3340a28f032a4373052150bcf3b801d122e291d81ae4fc522969f55c134f4401a3
+  languageName: node
+  linkType: hard
+
+"nanoid@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "nanoid@npm:6.0.2"
+  bin:
+    nanoid: bin/nanoid.js
+  checksum: 10c0/3c0223d2e658e6bab838af37112731df28eb5146b982e1b89bc1889b7a1476e0a36b4aa37ac6a567e7ebaf22a690d7916a80143a84cef77bd77416d0f1d20b9c
   languageName: node
   linkType: hard
 
@@ -12988,10 +13003,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"secure-json-parse@npm:^4.1.0":
-  version: 4.1.0
-  resolution: "secure-json-parse@npm:4.1.0"
-  checksum: 10c0/52b3f8125ea974db1333a5b63e6a1df550c36c0d5f9a263911d6732812bd02e938b30be324dcbbb9da3ef9bf5a84849e0dd911f56544003d3c09e8eee12504de
+"secure-json-parse@npm:^4.1.1":
+  version: 4.1.1
+  resolution: "secure-json-parse@npm:4.1.1"
+  checksum: 10c0/a34c69bc42a9112213f6c79fd9ab227396015b1f3c788fc18b66a8f00f285cfbba4e3b2ca9b8b202ff1268a85fbd92a7d6114f8164ea29a45330d5636db7440f
   languageName: node
   linkType: hard
 
