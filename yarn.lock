@@ -7068,12 +7068,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-interapp@npm:^0.17.1":
-  version: 0.17.1
-  resolution: "cozy-interapp@npm:0.17.1"
+"cozy-interapp@npm:^0.24.2":
+  version: 0.24.7
+  resolution: "cozy-interapp@npm:0.24.7"
   peerDependencies:
     "@babel/runtime": ">=7.12.5"
-  checksum: 10c0/b3ec14d4a4aaf897f6bd441c841f34861afbfd85bcec7fc713939f4c53e072ce1a0547ec67888aa7a1735fc5578cff0e022214cc231f3f8f132322ee2f3fe46e
+  checksum: 10c0/c517f1c48db421c91261a79cadf4242cb19b56879cea404da8c736c0357ccd9d97ecfd30fefd3b06d83b9526c558c1fe7dfd5c5e972dd95b84c31bef95eea1ea
   languageName: node
   linkType: hard
 
@@ -11020,7 +11020,7 @@ __metadata:
     cozy-device-helper: "npm:^4.0.2"
     cozy-flags: "npm:^4.8.2"
     cozy-intent: "npm:^2.30.2"
-    cozy-interapp: "npm:^0.17.1"
+    cozy-interapp: "npm:^0.24.2"
     cozy-logger: "npm:^1.17.0"
     cozy-minilog: "npm:^3.10.0"
     cozy-pouch-link: "npm:^62.3.0"
