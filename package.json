@@ -7,9 +7,8 @@
     "watch": "rsbuild build --watch --mode development",
     "start": "rsbuild dev",
     "analyze": "RSDOCTOR=true yarn build",
-    "lint": "yarn lint:js && yarn lint:styles",
+    "lint": "yarn lint:js",
     "lint:js": "eslint '{src,test}/**/*.{js,jsx,ts,tsx}'",
-    "lint:styles": "stylint src/styles --config ./.stylintrc",
     "test": "jest",
     "test:watch": "jest --watch",
     "cozyPublish": "cozy-app-publish --token $REGISTRY_TOKEN --prepublish downcloud"
@@ -52,8 +51,6 @@
     "jest-environment-jsdom": "^29.7.0",
     "prettier": "^3.0.2",
     "rsbuild-config-cozy-app": "^0.7.1",
-    "stylint": "1.5.9",
-    "stylus-config-cozy-app": "^0.1.0",
     "typescript": "4.9.5"
   },
   "resolutions": {
