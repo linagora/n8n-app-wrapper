@@ -60,7 +60,7 @@
     "cozy-interapp": "^0.17.1",
     "cozy-logger": "^1.17.0",
     "cozy-minilog": "^3.10.0",
-    "cozy-pouch-link": "^60.21.2",
+    "cozy-pouch-link": "^62.3.0",
     "cozy-realtime": "^5.8.2",
     "cozy-search": "^0.26.0",
     "cozy-ui": "^146.6.0",
