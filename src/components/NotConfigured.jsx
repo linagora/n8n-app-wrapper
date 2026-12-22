@@ -1,7 +1,7 @@
 import React from 'react'
-import { useI18n } from 'twake-i18n'
 
 import Empty from 'cozy-ui/transpiled/react/Empty'
+import { useI18n } from 'twake-i18n'
 
 import { N8n } from '@/components/Icons/N8n'
 

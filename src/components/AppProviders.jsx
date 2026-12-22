@@ -1,10 +1,10 @@
 import React from 'react'
-import I18n from 'twake-i18n'
 
 import { BarProvider } from 'cozy-bar'
 import { CozyProvider } from 'cozy-client'
 import MuiCozyTheme from 'cozy-ui/transpiled/react/MuiCozyTheme'
 import { BreakpointsProvider } from 'cozy-ui/transpiled/react/providers/Breakpoints'
+import I18n from 'twake-i18n'
 
 export const AppProviders = ({ client, lang, polyglot, children }) => {
   return (
