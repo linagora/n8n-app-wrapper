@@ -26,6 +26,14 @@ You can set the flag with the stack CLI, for example:
 cozy-stack instances modify <instance> --flag n8n.embedded-app-url=https://n8n.example.org
 ```
 
+## Links to an n8n page
+
+`#/bridge/<path>` opens `<path>` of n8n in the iframe, for example
+`#/bridge/workflow/<id>` for a workflow. It is the bridge of
+[cozy-external-bridge-container](https://github.com/linagora/cozy-libs/tree/master/packages/cozy-external-bridge-container),
+as in Twake Mail and Twake Chat. n8n does not run the bridge, so the address of
+the wrapper does not follow the navigation inside n8n.
+
 ## Development
 
 This project uses [Rsbuild](https://rsbuild.dev) through the shared
@@ -33,10 +41,11 @@ This project uses [Rsbuild](https://rsbuild.dev) through the shared
 
 ```sh
 nvm use
+corepack enable
 yarn install
 yarn start     # dev server served through a local Twake stack
 yarn build     # production build into ./build
-yarn lint      # eslint + stylint
+yarn lint      # eslint
 yarn test      # jest
 ```
 
