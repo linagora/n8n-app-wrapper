@@ -2677,6 +2677,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@linagora/twake-icons@npm:^2.13.1":
+  version: 2.17.0
+  resolution: "@linagora/twake-icons@npm:2.17.0"
+  dependencies:
+    mime: "npm:4.1.0"
+  peerDependencies:
+    react: ^18 || ^19
+  checksum: 10c0/7b237b20718c6a2200fcb3203f8a39cdff8b465377f89161f996dec723fa718ede571b76e3e282123f9753474224dff2cf42a5a1ed8a2d44c080c7f446979124
+  languageName: node
+  linkType: hard
+
 "@material-ui/core@npm:4.12.3":
   version: 4.12.3
   resolution: "@material-ui/core@npm:4.12.3"
@@ -10876,6 +10887,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"mime@npm:4.1.0":
+  version: 4.1.0
+  resolution: "mime@npm:4.1.0"
+  bin:
+    mime: bin/cli.js
+  checksum: 10c0/3b8602e50dff1049aea8bb2d4c65afc55bf7f3eb5c17fd2bcb315b8c8ae225a7553297d424d3621757c24cdba99e930ecdc4108467009cdc7ed55614cd55031d
+  languageName: node
+  linkType: hard
+
 "mime@npm:^2.4.0":
   version: 2.6.0
   resolution: "mime@npm:2.6.0"
@@ -11015,6 +11035,7 @@ __metadata:
     "@babel/core": "npm:^7.23.0"
     "@babel/polyfill": "npm:^7.12.1"
     "@babel/runtime": "npm:^7.22.15"
+    "@linagora/twake-icons": "npm:^2.13.1"
     "@rsbuild/core": "npm:2.3.2"
     "@testing-library/jest-dom": "npm:^6.9.1"
     "@testing-library/react": "npm:13.4.0"
