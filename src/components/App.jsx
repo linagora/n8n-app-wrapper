@@ -1,5 +1,6 @@
 import React from 'react'
 
+import { useExternalBridge } from 'cozy-external-bridge-container'
 import flag from 'cozy-flags'
 
 import { NotConfigured } from '@/components/NotConfigured'
@@ -18,12 +19,20 @@ export const App = () => {
     return <NotConfigured flagName={EMBEDDED_APP_URL_FLAG} />
   }
 
+  return <EmbeddedApp url={embeddedAppUrl} />
+}
+
+const EmbeddedApp = ({ url }) => {
+  const { isReady, urlToLoad } = useExternalBridge(url)
+
+  // We can not return null if bridge is not ready because to setup
+  // the bridge we need iframe HTML element
   return (
     <iframe
       id="embeddedApp"
       data-testid="embedded-app"
       title="n8n"
-      src={embeddedAppUrl}
+      src={isReady ? urlToLoad : null}
       allow="clipboard-read; clipboard-write"
     />
   )

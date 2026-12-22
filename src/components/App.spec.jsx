@@ -10,6 +10,10 @@ jest.mock('cozy-flags', () => ({
   default: { useFlag: jest.fn() }
 }))
 
+jest.mock('cozy-external-bridge-container', () => ({
+  useExternalBridge: url => ({ isReady: true, urlToLoad: url })
+}))
+
 jest.mock('@/components/NotConfigured', () => ({
   NotConfigured: () =>
     require('react').createElement('div', { 'data-testid': 'not-configured' })
