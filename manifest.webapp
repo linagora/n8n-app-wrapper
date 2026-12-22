@@ -26,6 +26,7 @@
       "long_description": "Wrapper Cozy autour d'une instance n8n. L'URL du service embarqué est fournie à l'exécution via le flag `n8n.embedded-app-url`."
     }
   },
+  "client_url_flag": "n8n.embedded-app-url",
   "routes": {
     "/": {
       "folder": "/",
