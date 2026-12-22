@@ -50,6 +50,7 @@
     "@assistant-ui/tap": "0.5.8"
   },
   "dependencies": {
+    "@linagora/twake-icons": "^2.13.1",
     "comlink": "^4.4.2",
     "cozy-bar": "^38.2.0",
     "cozy-client": "^62.3.0",
