@@ -64,7 +64,7 @@
     "cozy-realtime": "^5.8.2",
     "cozy-search": "^0.26.0",
     "cozy-ui": "^146.6.0",
-    "cozy-ui-plus": "^8.0.1",
+    "cozy-ui-plus": "^15.0.9",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-router-dom": "6.30.3",
