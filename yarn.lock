@@ -7045,17 +7045,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-flags@npm:^4.8.2":
-  version: 4.9.1
-  resolution: "cozy-flags@npm:4.9.1"
+"cozy-flags@npm:^4.9.1":
+  version: 4.9.7
+  resolution: "cozy-flags@npm:4.9.7"
   dependencies:
     microee: "npm:^0.0.6"
   peerDependencies:
     cozy-client: ">=20.0.0"
     react: ">=16.12.0"
   bin:
-    cozy-flags: ./bin/cozy-flags
-  checksum: 10c0/98ff0438107e07c254cc1c45c9584d7283328059be634d11a98727d08098c16864e1be35b6c4faea563dfb2e1643a18ac994e1c4ba880ce009997f91b00e044b
+    cozy-flags: bin/cozy-flags
+  checksum: 10c0/5496360e033c5325e99e53c7e486501ca45ee28e7fa24269e97ba8978a14b18273b22a88e2e3b889b1e9da4999dd7522ba6539d3b2625d237a0f8573bdc8902f
   languageName: node
   linkType: hard
 
@@ -11021,7 +11021,7 @@ __metadata:
     cozy-client: "npm:^62.3.0"
     cozy-dataproxy-lib: "npm:^4.15.5"
     cozy-device-helper: "npm:^4.0.2"
-    cozy-flags: "npm:^4.8.2"
+    cozy-flags: "npm:^4.9.1"
     cozy-intent: "npm:^2.30.2"
     cozy-interapp: "npm:^0.24.2"
     cozy-logger: "npm:^1.17.0"
