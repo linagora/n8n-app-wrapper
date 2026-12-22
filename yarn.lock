@@ -7059,15 +7059,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-intent@npm:^2.30.2":
-  version: 2.31.1
-  resolution: "cozy-intent@npm:2.31.1"
+"cozy-intent@npm:^2.31.1":
+  version: 2.31.6
+  resolution: "cozy-intent@npm:2.31.6"
   dependencies:
-    cozy-minilog: "npm:^3.10.1"
+    cozy-minilog: "npm:^3.10.5"
     post-me: "npm:0.4.5"
   peerDependencies:
     react: ">=16"
-  checksum: 10c0/7dbf3fedc9a698da47d5aafdc4d10f775127a5a403b8ae06011ae754b4cfbce61564d38eb00f359b78a15ab12a99504e494850b2a1a48b75748f078b748a7ad4
+  checksum: 10c0/d8f3d08681c4f302a1aeeb19d8fd6aa31e0f149d783e79d91d0a964c4cb7791d3447501305058e1a75cdd05d92c1f0460c86c54ed4688cf939882fd5ee99ddd2
   languageName: node
   linkType: hard
 
@@ -7090,12 +7090,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cozy-minilog@npm:^3.10.0, cozy-minilog@npm:^3.10.1":
+"cozy-minilog@npm:^3.10.0":
   version: 3.10.1
   resolution: "cozy-minilog@npm:3.10.1"
   dependencies:
     microee: "npm:0.0.6"
   checksum: 10c0/282d3048d44c1b6ffe03c28d34858338e34314bf74ea264cdcabec2f8784bb52c3393ffa0c842c548c74948163f7ced04d2046364f4df19f5edce2f33dcc2882
+  languageName: node
+  linkType: hard
+
+"cozy-minilog@npm:^3.10.5":
+  version: 3.10.5
+  resolution: "cozy-minilog@npm:3.10.5"
+  dependencies:
+    microee: "npm:0.0.6"
+  checksum: 10c0/d56fd16e19d1be063563bb40b5d0e0e4408a62af8b5811b9d0fa5187b86b27c4ebcdc0eeb070f7fb46510a6770602b36cda7a63eb1302c751fc1dc46cdca352d
   languageName: node
   linkType: hard
 
@@ -11022,7 +11031,7 @@ __metadata:
     cozy-dataproxy-lib: "npm:^4.15.5"
     cozy-device-helper: "npm:^4.0.2"
     cozy-flags: "npm:^4.9.1"
-    cozy-intent: "npm:^2.30.2"
+    cozy-intent: "npm:^2.31.1"
     cozy-interapp: "npm:^0.24.2"
     cozy-logger: "npm:^1.17.0"
     cozy-minilog: "npm:^3.10.0"

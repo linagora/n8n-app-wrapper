@@ -56,7 +56,7 @@
     "cozy-dataproxy-lib": "^4.15.5",
     "cozy-device-helper": "^4.0.2",
     "cozy-flags": "^4.9.1",
-    "cozy-intent": "^2.30.2",
+    "cozy-intent": "^2.31.1",
     "cozy-interapp": "^0.24.2",
     "cozy-logger": "^1.17.0",
     "cozy-minilog": "^3.10.0",
