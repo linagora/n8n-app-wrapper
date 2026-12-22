@@ -52,7 +52,7 @@
   "dependencies": {
     "comlink": "^4.4.2",
     "cozy-bar": "^33.3.3",
-    "cozy-client": "^60.23.1",
+    "cozy-client": "^62.3.0",
     "cozy-dataproxy-lib": "^4.13.1",
     "cozy-device-helper": "^4.0.2",
     "cozy-flags": "^4.8.2",
